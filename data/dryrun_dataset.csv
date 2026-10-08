@@ -1,0 +1,6 @@
+text,category,cleaned_text,overall_sentiment,emoji_pos,emoji_neg,emoji_neu,emoji_total,music_present,acting_present,storytelling_present,cinematography_present,music_sentiment,acting_sentiment,storytelling_sentiment,cinematography_sentiment
+this movie was awesome! music was super and acting was neat 😊,Positive,this movie was awesome! music was super and acting was neat 😊,0,1.0,0.0,0.0,1.0,1,1,0,0,0,0,-1,-1
+"worst screenplay, story was waste and music bgm was terrible 😡",Negative,"worst screenplay, story was waste and music bgm was terrible 😡",1,0.0,1.0,0.0,1.0,1,0,1,0,1,-1,1,-1
+"cinematography was good, but overall mixed feelings 😐",Mixed_feelings,"cinematography was good, but overall mixed feelings 😐",2,0.0,0.0,1.0,1.0,0,0,0,1,-1,-1,-1,2
+"acting by superstar was mass, though director did ok work 👍",Positive,"acting by superstar was mass, though director did ok work 👍",0,1.0,0.0,0.0,1.0,0,1,1,0,-1,0,0,-1
+"simply superb direction, story was nice",Positive,"simply superb direction, story was nice",0,0.0,0.0,0.0,0.0,0,0,1,0,-1,-1,0,-1

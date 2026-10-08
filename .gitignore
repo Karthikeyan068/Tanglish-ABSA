@@ -1,0 +1,44 @@
+# Model weights & training checkpoints
+checkpoints/
+checkpoints_hybrid/
+xlm-roberta-tanglish/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Raw corpus & backups
+tanglish_corpus.jsonl
+backup/
+
+# Academic report builds, mark sheets, slides, and temporary artifacts
+UG_Project_Report/
+output/
+tmp/
+.ppt-inspect/
+auto_compile.py
+document.*
+SCOPE2025_Template.pdf
+Tanglish_UG_Report.pdf
+updated_UG_Project_format_even_2025-26-1.pdf
+figure1.pdf
+figure1.png
+figure2.pdf
+figure2.png
+fire.png
+/test.tsv
+cinematography.txt
+storytelling.txt
+tanglish_cinematography_reviews.txt
+*.xlsx
+
+# Python & environment
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
