@@ -1,0 +1,201 @@
+﻿text,category,overall_sentiment,cleaned_text,emoji_pos,emoji_neg,emoji_neu,emoji_total,template_id,is_synthetic,music_present,music_sentiment,acting_present,acting_sentiment,storytelling_present,storytelling_sentiment,cinematography_present,cinematography_sentiment
+"Vijay acting okay dhan, not great but not bad either.",Mixed_feelings,2,"Vijay acting okay dhan, not great but not bad either.",0.0,0.0,0.0,0.0,tmpl_00,1,0,-1,1,2,0,-1,0,-1
+"Vijay acting okay dhan, not great but not great not bad either.",Mixed_feelings,2,"Vijay acting okay dhan, not great but not great not bad either.",0.0,0.0,0.0,0.0,tmpl_00,1,0,-1,1,2,0,-1,0,-1
+"Ajith acting okay dhan, not great but not bad either.",Mixed_feelings,2,"Ajith acting okay dhan, not great but not bad either.",0.0,0.0,0.0,0.0,tmpl_00,1,0,-1,1,2,0,-1,0,-1
+"Ajith acting ok dhan dhan, nothing special but not bad either.",Mixed_feelings,2,"Ajith acting ok dhan dhan, nothing special but not bad either.",0.0,0.0,0.0,0.0,tmpl_00,1,0,-1,1,2,0,-1,0,-1
+"Ajith acting okay dhan, not great but okk okk either.",Mixed_feelings,2,"Ajith acting okay dhan, not great but okk okk either.",0.0,0.0,0.0,0.0,tmpl_00,1,0,-1,1,2,0,-1,0,-1
+"Ajith acting ok dhan, not great but not bad either.",Mixed_feelings,2,"Ajith acting ok dhan, not great but not bad either.",0.0,0.0,0.0,0.0,tmpl_00,1,0,-1,1,2,0,-1,0,-1
+Vijay performance average level mattum irundhudhu.,Mixed_feelings,2,Vijay performance average level mattum irundhudhu.,0.0,0.0,0.0,0.0,tmpl_01,1,0,-1,1,2,0,-1,0,-1
+Vijay performance middle la level mattum irundhudhu.,Mixed_feelings,2,Vijay performance middle la level mattum irundhudhu.,0.0,0.0,0.0,0.0,tmpl_01,1,0,-1,1,2,0,-1,0,-1
+Ajith performance average level mattum irundhudhu.,Mixed_feelings,2,Ajith performance average level mattum irundhudhu.,0.0,0.0,0.0,0.0,tmpl_01,1,0,-1,1,2,0,-1,0,-1
+Rajini performance average level mattum irundhudhu.,Mixed_feelings,2,Rajini performance average level mattum irundhudhu.,0.0,0.0,0.0,0.0,tmpl_01,1,0,-1,1,2,0,-1,0,-1
+Rajini performance mediocre level mattum irundhudhu.,Mixed_feelings,2,Rajini performance mediocre level mattum irundhudhu.,0.0,0.0,0.0,0.0,tmpl_01,1,0,-1,1,2,0,-1,0,-1
+Dhanush performance average level mattum irundhudhu.,Mixed_feelings,2,Dhanush performance average level mattum irundhudhu.,0.0,0.0,0.0,0.0,tmpl_01,1,0,-1,1,2,0,-1,0,-1
+"Vijay nadippu paravaayilla, but nothing extraordinary.",Mixed_feelings,2,"Vijay nadippu paravaayilla, but nothing extraordinary.",0.0,0.0,0.0,0.0,tmpl_02,1,0,-1,1,2,0,-1,0,-1
+"Ajith nadippu paravaayilla, but nothing extraordinary.",Mixed_feelings,2,"Ajith nadippu paravaayilla, but nothing extraordinary.",0.0,0.0,0.0,0.0,tmpl_02,1,0,-1,1,2,0,-1,0,-1
+"Rajini nadippu paravaayilla, but nothing extraordinary.",Mixed_feelings,2,"Rajini nadippu paravaayilla, but nothing extraordinary.",0.0,0.0,0.0,0.0,tmpl_02,1,0,-1,1,2,0,-1,0,-1
+"Dhanush nadippu paravaayilla, but nothing extraordinary.",Mixed_feelings,2,"Dhanush nadippu paravaayilla, but nothing extraordinary.",0.0,0.0,0.0,0.0,tmpl_02,1,0,-1,1,2,0,-1,0,-1
+"Vikram nadippu paravaayilla, but nothing extraordinary.",Mixed_feelings,2,"Vikram nadippu paravaayilla, but nothing extraordinary.",0.0,0.0,0.0,0.0,tmpl_02,1,0,-1,1,2,0,-1,0,-1
+"Karthi nadippu paravaayilla, but nothing extraordinary.",Mixed_feelings,2,"Karthi nadippu paravaayilla, but nothing extraordinary.",0.0,0.0,0.0,0.0,tmpl_02,1,0,-1,1,2,0,-1,0,-1
+"Vijay did an okay job, nothing to write home about.",Mixed_feelings,2,"Vijay did an okay job, nothing to write home about.",0.0,0.0,0.0,0.0,tmpl_03,1,0,-1,1,2,0,-1,0,-1
+"Vijay did an ok job, nothing to write home about.",Mixed_feelings,2,"Vijay did an ok job, nothing to write home about.",0.0,0.0,0.0,0.0,tmpl_03,1,0,-1,1,2,0,-1,0,-1
+"Ajith did an okay job, nothing to write home about.",Mixed_feelings,2,"Ajith did an okay job, nothing to write home about.",0.0,0.0,0.0,0.0,tmpl_03,1,0,-1,1,2,0,-1,0,-1
+"Ajith did an sari dhan job, nothing to write home about.",Mixed_feelings,2,"Ajith did an sari dhan job, nothing to write home about.",0.0,0.0,0.0,0.0,tmpl_03,1,0,-1,1,2,0,-1,0,-1
+"Ajith did an okk job, nothing to write home about.",Mixed_feelings,2,"Ajith did an okk job, nothing to write home about.",0.0,0.0,0.0,0.0,tmpl_03,1,0,-1,1,2,0,-1,0,-1
+"Rajini did an okay job, nothing to write home about.",Mixed_feelings,2,"Rajini did an okay job, nothing to write home about.",0.0,0.0,0.0,0.0,tmpl_03,1,0,-1,1,2,0,-1,0,-1
+"Vijay acting sari thaan, expectation vera level la irundha.",Mixed_feelings,2,"Vijay acting sari thaan, expectation vera level la irundha.",0.0,0.0,0.0,0.0,tmpl_04,1,0,-1,1,2,0,-1,0,-1
+"Vijay acting so so, expectation vera level la irundha.",Mixed_feelings,2,"Vijay acting so so, expectation vera level la irundha.",0.0,0.0,0.0,0.0,tmpl_04,1,0,-1,1,2,0,-1,0,-1
+"Ajith acting sari thaan, expectation vera level la irundha.",Mixed_feelings,2,"Ajith acting sari thaan, expectation vera level la irundha.",0.0,0.0,0.0,0.0,tmpl_04,1,0,-1,1,2,0,-1,0,-1
+"Rajini acting sari thaan, expectation vera level la irundha.",Mixed_feelings,2,"Rajini acting sari thaan, expectation vera level la irundha.",0.0,0.0,0.0,0.0,tmpl_04,1,0,-1,1,2,0,-1,0,-1
+"Dhanush acting sari thaan, expectation vera level la irundha.",Mixed_feelings,2,"Dhanush acting sari thaan, expectation vera level la irundha.",0.0,0.0,0.0,0.0,tmpl_04,1,0,-1,1,2,0,-1,0,-1
+"Dhanush acting so so, expectation vera level la irundha.",Mixed_feelings,2,"Dhanush acting so so, expectation vera level la irundha.",0.0,0.0,0.0,0.0,tmpl_04,1,0,-1,1,2,0,-1,0,-1
+"Vijay performance decent, but the character didn't have much scope.",Mixed_feelings,2,"Vijay performance decent, but the character didn't have much scope.",0.0,0.0,0.0,0.0,tmpl_05,1,0,-1,1,2,0,-1,0,-1
+"Ajith performance decent, but the character didn't have much scope.",Mixed_feelings,2,"Ajith performance decent, but the character didn't have much scope.",0.0,0.0,0.0,0.0,tmpl_05,1,0,-1,1,2,0,-1,0,-1
+"Ajith performance okay okay, but the character didn't have much scope.",Mixed_feelings,2,"Ajith performance okay okay, but the character didn't have much scope.",0.0,0.0,0.0,0.0,tmpl_05,1,0,-1,1,2,0,-1,0,-1
+"Rajini performance decent, but the character didn't have much scope.",Mixed_feelings,2,"Rajini performance decent, but the character didn't have much scope.",0.0,0.0,0.0,0.0,tmpl_05,1,0,-1,1,2,0,-1,0,-1
+"Dhanush performance decent, but the character didn't have much scope.",Mixed_feelings,2,"Dhanush performance decent, but the character didn't have much scope.",0.0,0.0,0.0,0.0,tmpl_05,1,0,-1,1,2,0,-1,0,-1
+"Dhanush performance sari dhaan, but the character didn't have much scope.",Mixed_feelings,2,"Dhanush performance sari dhaan, but the character didn't have much scope.",0.0,0.0,0.0,0.0,tmpl_05,1,0,-1,1,2,0,-1,0,-1
+Vijay acting not bad but not impressive also.,Mixed_feelings,2,Vijay acting not bad but not impressive also.,0.0,0.0,0.0,0.0,tmpl_06,1,0,-1,1,2,0,-1,0,-1
+Vijay acting not great not bad but not impressive also.,Mixed_feelings,2,Vijay acting not great not bad but not impressive also.,0.0,0.0,0.0,0.0,tmpl_06,1,0,-1,1,2,0,-1,0,-1
+Ajith acting not bad but not impressive also.,Mixed_feelings,2,Ajith acting not bad but not impressive also.,0.0,0.0,0.0,0.0,tmpl_06,1,0,-1,1,2,0,-1,0,-1
+Ajith acting paravaayilla but not impressive also.,Mixed_feelings,2,Ajith acting paravaayilla but not impressive also.,0.0,0.0,0.0,0.0,tmpl_06,1,0,-1,1,2,0,-1,0,-1
+Rajini acting not bad but not impressive also.,Mixed_feelings,2,Rajini acting not bad but not impressive also.,0.0,0.0,0.0,0.0,tmpl_06,1,0,-1,1,2,0,-1,0,-1
+Rajini acting not great not bad but not impressive also.,Mixed_feelings,2,Rajini acting not great not bad but not impressive also.,0.0,0.0,0.0,0.0,tmpl_06,1,0,-1,1,2,0,-1,0,-1
+"Vijay okay la nadichirukaar, but the role was weak.",Mixed_feelings,2,"Vijay okay la nadichirukaar, but the role was weak.",0.0,0.0,0.0,0.0,tmpl_07,1,0,-1,1,2,0,-1,0,-1
+"Ajith okay la nadichirukaar, but the role was weak.",Mixed_feelings,2,"Ajith okay la nadichirukaar, but the role was weak.",0.0,0.0,0.0,0.0,tmpl_07,1,0,-1,1,2,0,-1,0,-1
+"Ajith okk la nadichirukaar, but the role was weak.",Mixed_feelings,2,"Ajith okk la nadichirukaar, but the role was weak.",0.0,0.0,0.0,0.0,tmpl_07,1,0,-1,1,2,0,-1,0,-1
+"Ajith ok la nadichirukaar, but the role was weak.",Mixed_feelings,2,"Ajith ok la nadichirukaar, but the role was weak.",0.0,0.0,0.0,0.0,tmpl_07,1,0,-1,1,2,0,-1,0,-1
+"Rajini okay la nadichirukaar, but the role was weak.",Mixed_feelings,2,"Rajini okay la nadichirukaar, but the role was weak.",0.0,0.0,0.0,0.0,tmpl_07,1,0,-1,1,2,0,-1,0,-1
+"Rajini okk la nadichirukaar, but the role was weak.",Mixed_feelings,2,"Rajini okk la nadichirukaar, but the role was weak.",0.0,0.0,0.0,0.0,tmpl_07,1,0,-1,1,2,0,-1,0,-1
+"Cast performance average, Vijay va thavira baaki ok.",Mixed_feelings,2,"Cast performance average, Vijay va thavira baaki ok.",0.0,0.0,0.0,0.0,tmpl_08,1,0,-1,1,2,0,-1,0,-1
+"Cast performance middle la, Vijay va thavira baaki ok.",Mixed_feelings,2,"Cast performance middle la, Vijay va thavira baaki ok.",0.0,0.0,0.0,0.0,tmpl_08,1,0,-1,1,2,0,-1,0,-1
+"Cast performance average, Ajith va thavira baaki ok.",Mixed_feelings,2,"Cast performance average, Ajith va thavira baaki ok.",0.0,0.0,0.0,0.0,tmpl_08,1,0,-1,1,2,0,-1,0,-1
+"Cast performance average, Rajini va thavira baaki ok.",Mixed_feelings,2,"Cast performance average, Rajini va thavira baaki ok.",0.0,0.0,0.0,0.0,tmpl_08,1,0,-1,1,2,0,-1,0,-1
+"Cast performance so so, Rajini va thavira baaki ok.",Mixed_feelings,2,"Cast performance so so, Rajini va thavira baaki ok.",0.0,0.0,0.0,0.0,tmpl_08,1,0,-1,1,2,0,-1,0,-1
+"Cast performance average, Dhanush va thavira baaki ok.",Mixed_feelings,2,"Cast performance average, Dhanush va thavira baaki ok.",0.0,0.0,0.0,0.0,tmpl_08,1,0,-1,1,2,0,-1,0,-1
+"Vijay acting paarkalave paravaayillai, but didn't stand out.",Mixed_feelings,2,"Vijay acting paarkalave paravaayillai, but didn't stand out.",0.0,0.0,0.0,0.0,tmpl_09,1,0,-1,1,2,0,-1,0,-1
+"Vijay acting paarkalave not bad, but didn't stand out.",Mixed_feelings,2,"Vijay acting paarkalave not bad, but didn't stand out.",0.0,0.0,0.0,0.0,tmpl_09,1,0,-1,1,2,0,-1,0,-1
+"Ajith acting paarkalave paravaayillai, but didn't stand out.",Mixed_feelings,2,"Ajith acting paarkalave paravaayillai, but didn't stand out.",0.0,0.0,0.0,0.0,tmpl_09,1,0,-1,1,2,0,-1,0,-1
+"Rajini acting paarkalave paravaayillai, but didn't stand out.",Mixed_feelings,2,"Rajini acting paarkalave paravaayillai, but didn't stand out.",0.0,0.0,0.0,0.0,tmpl_09,1,0,-1,1,2,0,-1,0,-1
+"Rajini acting paarkalave paravaayilla, but didn't stand out.",Mixed_feelings,2,"Rajini acting paarkalave paravaayilla, but didn't stand out.",0.0,0.0,0.0,0.0,tmpl_09,1,0,-1,1,2,0,-1,0,-1
+"Dhanush acting paarkalave paravaayillai, but didn't stand out.",Mixed_feelings,2,"Dhanush acting paarkalave paravaayillai, but didn't stand out.",0.0,0.0,0.0,0.0,tmpl_09,1,0,-1,1,2,0,-1,0,-1
+"Vijay did what was required, nothing more.",Mixed_feelings,2,"Vijay did what was required, nothing more.",0.0,0.0,0.0,0.0,tmpl_10,1,0,-1,1,2,0,-1,0,-1
+"Ajith did what was required, nothing more.",Mixed_feelings,2,"Ajith did what was required, nothing more.",0.0,0.0,0.0,0.0,tmpl_10,1,0,-1,1,2,0,-1,0,-1
+"Rajini did what was required, nothing more.",Mixed_feelings,2,"Rajini did what was required, nothing more.",0.0,0.0,0.0,0.0,tmpl_10,1,0,-1,1,2,0,-1,0,-1
+"Dhanush did what was required, nothing more.",Mixed_feelings,2,"Dhanush did what was required, nothing more.",0.0,0.0,0.0,0.0,tmpl_10,1,0,-1,1,2,0,-1,0,-1
+"Vikram did what was required, nothing more.",Mixed_feelings,2,"Vikram did what was required, nothing more.",0.0,0.0,0.0,0.0,tmpl_10,1,0,-1,1,2,0,-1,0,-1
+"Karthi did what was required, nothing more.",Mixed_feelings,2,"Karthi did what was required, nothing more.",0.0,0.0,0.0,0.0,tmpl_10,1,0,-1,1,2,0,-1,0,-1
+Vijay performance mediocre but fits the role.,Mixed_feelings,2,Vijay performance mediocre but fits the role.,0.0,0.0,0.0,0.0,tmpl_11,1,0,-1,1,2,0,-1,0,-1
+Ajith performance mediocre but fits the role.,Mixed_feelings,2,Ajith performance mediocre but fits the role.,0.0,0.0,0.0,0.0,tmpl_11,1,0,-1,1,2,0,-1,0,-1
+Rajini performance mediocre but fits the role.,Mixed_feelings,2,Rajini performance mediocre but fits the role.,0.0,0.0,0.0,0.0,tmpl_11,1,0,-1,1,2,0,-1,0,-1
+Dhanush performance mediocre but fits the role.,Mixed_feelings,2,Dhanush performance mediocre but fits the role.,0.0,0.0,0.0,0.0,tmpl_11,1,0,-1,1,2,0,-1,0,-1
+Vikram performance mediocre but fits the role.,Mixed_feelings,2,Vikram performance mediocre but fits the role.,0.0,0.0,0.0,0.0,tmpl_11,1,0,-1,1,2,0,-1,0,-1
+Karthi performance mediocre but fits the role.,Mixed_feelings,2,Karthi performance mediocre but fits the role.,0.0,0.0,0.0,0.0,tmpl_11,1,0,-1,1,2,0,-1,0,-1
+Vijay acting suit aagudhu but not memorable.,Mixed_feelings,2,Vijay acting suit aagudhu but not memorable.,0.0,0.0,0.0,0.0,tmpl_12,1,0,-1,1,2,0,-1,0,-1
+Ajith acting suit aagudhu but not memorable.,Mixed_feelings,2,Ajith acting suit aagudhu but not memorable.,0.0,0.0,0.0,0.0,tmpl_12,1,0,-1,1,2,0,-1,0,-1
+Rajini acting suit aagudhu but not memorable.,Mixed_feelings,2,Rajini acting suit aagudhu but not memorable.,0.0,0.0,0.0,0.0,tmpl_12,1,0,-1,1,2,0,-1,0,-1
+Dhanush acting suit aagudhu but not memorable.,Mixed_feelings,2,Dhanush acting suit aagudhu but not memorable.,0.0,0.0,0.0,0.0,tmpl_12,1,0,-1,1,2,0,-1,0,-1
+Vikram acting suit aagudhu but not memorable.,Mixed_feelings,2,Vikram acting suit aagudhu but not memorable.,0.0,0.0,0.0,0.0,tmpl_12,1,0,-1,1,2,0,-1,0,-1
+Karthi acting suit aagudhu but not memorable.,Mixed_feelings,2,Karthi acting suit aagudhu but not memorable.,0.0,0.0,0.0,0.0,tmpl_12,1,0,-1,1,2,0,-1,0,-1
+"Hero acting okay level dhan, heroine decent.",Mixed_feelings,2,"Hero acting okay level dhan, heroine decent.",0.0,0.0,0.0,0.0,tmpl_13,1,0,-1,1,2,0,-1,0,-1
+"Hero acting okk level dhan, heroine decent.",Mixed_feelings,2,"Hero acting okk level dhan, heroine decent.",0.0,0.0,0.0,0.0,tmpl_13,1,0,-1,1,2,0,-1,0,-1
+"Hero acting okay level dhan, heroine not bad.",Mixed_feelings,2,"Hero acting okay level dhan, heroine not bad.",0.0,0.0,0.0,0.0,tmpl_13,1,0,-1,1,2,0,-1,0,-1
+"Hero acting ok level dhan, heroine decent.",Mixed_feelings,2,"Hero acting ok level dhan, heroine decent.",0.0,0.0,0.0,0.0,tmpl_13,1,0,-1,1,2,0,-1,0,-1
+"Hero acting ok dhan level dhan, heroine ok dhan ok dhan.",Mixed_feelings,2,"Hero acting ok dhan level dhan, heroine ok dhan ok dhan.",0.0,0.0,0.0,0.0,tmpl_13,1,0,-1,1,2,0,-1,0,-1
+"Hero acting ok level dhan, heroine not bad.",Mixed_feelings,2,"Hero acting ok level dhan, heroine not bad.",0.0,0.0,0.0,0.0,tmpl_13,1,0,-1,1,2,0,-1,0,-1
+Acting department average but doesn't hurt the film.,Mixed_feelings,2,Acting department average but doesn't hurt the film.,0.0,0.0,0.0,0.0,tmpl_14,1,0,-1,1,2,0,-1,0,-1
+Acting department average level but doesn't hurt the film.,Mixed_feelings,2,Acting department average level but doesn't hurt the film.,0.0,0.0,0.0,0.0,tmpl_14,1,0,-1,1,2,0,-1,0,-1
+Acting department mediocre but doesn't hurt the film.,Mixed_feelings,2,Acting department mediocre but doesn't hurt the film.,0.0,0.0,0.0,0.0,tmpl_14,1,0,-1,1,2,0,-1,0,-1
+Acting department middle la but doesn't hurt the film.,Mixed_feelings,2,Acting department middle la but doesn't hurt the film.,0.0,0.0,0.0,0.0,tmpl_14,1,0,-1,1,2,0,-1,0,-1
+Acting department so so but doesn't hurt the film.,Mixed_feelings,2,Acting department so so but doesn't hurt the film.,0.0,0.0,0.0,0.0,tmpl_14,1,0,-1,1,2,0,-1,0,-1
+"Cast performance decent la irundhudhu, not the highlight though.",Mixed_feelings,2,"Cast performance decent la irundhudhu, not the highlight though.",0.0,0.0,0.0,0.0,tmpl_15,1,0,-1,1,2,0,-1,0,-1
+"Cast performance not bad la irundhudhu, not the highlight though.",Mixed_feelings,2,"Cast performance not bad la irundhudhu, not the highlight though.",0.0,0.0,0.0,0.0,tmpl_15,1,0,-1,1,2,0,-1,0,-1
+"Cast performance okay okay la irundhudhu, not the highlight though.",Mixed_feelings,2,"Cast performance okay okay la irundhudhu, not the highlight though.",0.0,0.0,0.0,0.0,tmpl_15,1,0,-1,1,2,0,-1,0,-1
+"Cast performance ok dhan ok dhan la irundhudhu, not the highlight though.",Mixed_feelings,2,"Cast performance ok dhan ok dhan la irundhudhu, not the highlight though.",0.0,0.0,0.0,0.0,tmpl_15,1,0,-1,1,2,0,-1,0,-1
+"Cast performance sari dhan sari dhan la irundhudhu, not the highlight though.",Mixed_feelings,2,"Cast performance sari dhan sari dhan la irundhudhu, not the highlight though.",0.0,0.0,0.0,0.0,tmpl_15,1,0,-1,1,2,0,-1,0,-1
+"Cast performance sari dhaan la irundhudhu, not the highlight though.",Mixed_feelings,2,"Cast performance sari dhaan la irundhudhu, not the highlight though.",0.0,0.0,0.0,0.0,tmpl_15,1,0,-1,1,2,0,-1,0,-1
+"Vijay la expectations irundhudhu, but average performance dhan.",Mixed_feelings,2,"Vijay la expectations irundhudhu, but average performance dhan.",0.0,0.0,0.0,0.0,tmpl_16,1,0,-1,1,2,0,-1,0,-1
+"Vijay la expectations irundhudhu, but middle la performance dhan.",Mixed_feelings,2,"Vijay la expectations irundhudhu, but middle la performance dhan.",0.0,0.0,0.0,0.0,tmpl_16,1,0,-1,1,2,0,-1,0,-1
+"Vijay la expectations irundhudhu, but so so performance dhan.",Mixed_feelings,2,"Vijay la expectations irundhudhu, but so so performance dhan.",0.0,0.0,0.0,0.0,tmpl_16,1,0,-1,1,2,0,-1,0,-1
+"Ajith la expectations irundhudhu, but average performance dhan.",Mixed_feelings,2,"Ajith la expectations irundhudhu, but average performance dhan.",0.0,0.0,0.0,0.0,tmpl_16,1,0,-1,1,2,0,-1,0,-1
+"Ajith la expectations irundhudhu, but so so performance dhan.",Mixed_feelings,2,"Ajith la expectations irundhudhu, but so so performance dhan.",0.0,0.0,0.0,0.0,tmpl_16,1,0,-1,1,2,0,-1,0,-1
+"Rajini la expectations irundhudhu, but average performance dhan.",Mixed_feelings,2,"Rajini la expectations irundhudhu, but average performance dhan.",0.0,0.0,0.0,0.0,tmpl_16,1,0,-1,1,2,0,-1,0,-1
+Vijay role ku suit aagudhu but not showcasing full potential.,Mixed_feelings,2,Vijay role ku suit aagudhu but not showcasing full potential.,0.0,0.0,0.0,0.0,tmpl_17,1,0,-1,1,2,0,-1,0,-1
+Ajith role ku suit aagudhu but not showcasing full potential.,Mixed_feelings,2,Ajith role ku suit aagudhu but not showcasing full potential.,0.0,0.0,0.0,0.0,tmpl_17,1,0,-1,1,2,0,-1,0,-1
+Rajini role ku suit aagudhu but not showcasing full potential.,Mixed_feelings,2,Rajini role ku suit aagudhu but not showcasing full potential.,0.0,0.0,0.0,0.0,tmpl_17,1,0,-1,1,2,0,-1,0,-1
+Dhanush role ku suit aagudhu but not showcasing full potential.,Mixed_feelings,2,Dhanush role ku suit aagudhu but not showcasing full potential.,0.0,0.0,0.0,0.0,tmpl_17,1,0,-1,1,2,0,-1,0,-1
+Vikram role ku suit aagudhu but not showcasing full potential.,Mixed_feelings,2,Vikram role ku suit aagudhu but not showcasing full potential.,0.0,0.0,0.0,0.0,tmpl_17,1,0,-1,1,2,0,-1,0,-1
+Karthi role ku suit aagudhu but not showcasing full potential.,Mixed_feelings,2,Karthi role ku suit aagudhu but not showcasing full potential.,0.0,0.0,0.0,0.0,tmpl_17,1,0,-1,1,2,0,-1,0,-1
+Acting paravaayillai but nothing spectacular from Vijay.,Mixed_feelings,2,Acting paravaayillai but nothing spectacular from Vijay.,0.0,0.0,0.0,0.0,tmpl_18,1,0,-1,1,2,0,-1,0,-1
+Acting paravaayilla but nothing spectacular from Vijay.,Mixed_feelings,2,Acting paravaayilla but nothing spectacular from Vijay.,0.0,0.0,0.0,0.0,tmpl_18,1,0,-1,1,2,0,-1,0,-1
+Acting paravaayillai but nothing spectacular from Ajith.,Mixed_feelings,2,Acting paravaayillai but nothing spectacular from Ajith.,0.0,0.0,0.0,0.0,tmpl_18,1,0,-1,1,2,0,-1,0,-1
+Acting paravaayillai but nothing spectacular from Rajini.,Mixed_feelings,2,Acting paravaayillai but nothing spectacular from Rajini.,0.0,0.0,0.0,0.0,tmpl_18,1,0,-1,1,2,0,-1,0,-1
+Acting paravailla but nothing spectacular from Rajini.,Mixed_feelings,2,Acting paravailla but nothing spectacular from Rajini.,0.0,0.0,0.0,0.0,tmpl_18,1,0,-1,1,2,0,-1,0,-1
+Acting paravaayillai but nothing spectacular from Dhanush.,Mixed_feelings,2,Acting paravaayillai but nothing spectacular from Dhanush.,0.0,0.0,0.0,0.0,tmpl_18,1,0,-1,1,2,0,-1,0,-1
+Vijay performance neither impressive nor disappointing.,Mixed_feelings,2,Vijay performance neither impressive nor disappointing.,0.0,0.0,0.0,0.0,tmpl_19,1,0,-1,1,2,0,-1,0,-1
+Ajith performance neither impressive nor disappointing.,Mixed_feelings,2,Ajith performance neither impressive nor disappointing.,0.0,0.0,0.0,0.0,tmpl_19,1,0,-1,1,2,0,-1,0,-1
+Rajini performance neither impressive nor disappointing.,Mixed_feelings,2,Rajini performance neither impressive nor disappointing.,0.0,0.0,0.0,0.0,tmpl_19,1,0,-1,1,2,0,-1,0,-1
+Dhanush performance neither impressive nor disappointing.,Mixed_feelings,2,Dhanush performance neither impressive nor disappointing.,0.0,0.0,0.0,0.0,tmpl_19,1,0,-1,1,2,0,-1,0,-1
+Vikram performance neither impressive nor disappointing.,Mixed_feelings,2,Vikram performance neither impressive nor disappointing.,0.0,0.0,0.0,0.0,tmpl_19,1,0,-1,1,2,0,-1,0,-1
+Karthi performance neither impressive nor disappointing.,Mixed_feelings,2,Karthi performance neither impressive nor disappointing.,0.0,0.0,0.0,0.0,tmpl_19,1,0,-1,1,2,0,-1,0,-1
+"Vijay nadippu average, screenplay dhan weak.",Mixed_feelings,2,"Vijay nadippu average, screenplay dhan weak.",0.0,0.0,0.0,0.0,tmpl_20,1,0,-1,1,2,0,-1,0,-1
+"Vijay nadippu middle la, screenplay dhan weak.",Mixed_feelings,2,"Vijay nadippu middle la, screenplay dhan weak.",0.0,0.0,0.0,0.0,tmpl_20,1,0,-1,1,2,0,-1,0,-1
+"Vijay nadippu mediocre, screenplay dhan weak.",Mixed_feelings,2,"Vijay nadippu mediocre, screenplay dhan weak.",0.0,0.0,0.0,0.0,tmpl_20,1,0,-1,1,2,0,-1,0,-1
+"Ajith nadippu average, screenplay dhan weak.",Mixed_feelings,2,"Ajith nadippu average, screenplay dhan weak.",0.0,0.0,0.0,0.0,tmpl_20,1,0,-1,1,2,0,-1,0,-1
+"Rajini nadippu average, screenplay dhan weak.",Mixed_feelings,2,"Rajini nadippu average, screenplay dhan weak.",0.0,0.0,0.0,0.0,tmpl_20,1,0,-1,1,2,0,-1,0,-1
+"Rajini nadippu middle la, screenplay dhan weak.",Mixed_feelings,2,"Rajini nadippu middle la, screenplay dhan weak.",0.0,0.0,0.0,0.0,tmpl_20,1,0,-1,1,2,0,-1,0,-1
+"Vijay acted okay, character ku vendum pola irundhudhu.",Mixed_feelings,2,"Vijay acted okay, character ku vendum pola irundhudhu.",0.0,0.0,0.0,0.0,tmpl_21,1,0,-1,1,2,0,-1,0,-1
+"Vijay acted okk, character ku vendum pola irundhudhu.",Mixed_feelings,2,"Vijay acted okk, character ku vendum pola irundhudhu.",0.0,0.0,0.0,0.0,tmpl_21,1,0,-1,1,2,0,-1,0,-1
+"Ajith acted okay, character ku vendum pola irundhudhu.",Mixed_feelings,2,"Ajith acted okay, character ku vendum pola irundhudhu.",0.0,0.0,0.0,0.0,tmpl_21,1,0,-1,1,2,0,-1,0,-1
+"Ajith acted sari dhan, character ku vendum pola irundhudhu.",Mixed_feelings,2,"Ajith acted sari dhan, character ku vendum pola irundhudhu.",0.0,0.0,0.0,0.0,tmpl_21,1,0,-1,1,2,0,-1,0,-1
+"Rajini acted okay, character ku vendum pola irundhudhu.",Mixed_feelings,2,"Rajini acted okay, character ku vendum pola irundhudhu.",0.0,0.0,0.0,0.0,tmpl_21,1,0,-1,1,2,0,-1,0,-1
+"Rajini acted ok, character ku vendum pola irundhudhu.",Mixed_feelings,2,"Rajini acted ok, character ku vendum pola irundhudhu.",0.0,0.0,0.0,0.0,tmpl_21,1,0,-1,1,2,0,-1,0,-1
+"Performance okay, but Vijay has done much better before.",Mixed_feelings,2,"Performance okay, but Vijay has done much better before.",0.0,0.0,0.0,0.0,tmpl_22,1,0,-1,1,2,0,-1,0,-1
+"Performance ok dhan, but Vijay has done much better before.",Mixed_feelings,2,"Performance ok dhan, but Vijay has done much better before.",0.0,0.0,0.0,0.0,tmpl_22,1,0,-1,1,2,0,-1,0,-1
+"Performance okay, but Ajith has done much better before.",Mixed_feelings,2,"Performance okay, but Ajith has done much better before.",0.0,0.0,0.0,0.0,tmpl_22,1,0,-1,1,2,0,-1,0,-1
+"Performance okay, but Rajini has done much better before.",Mixed_feelings,2,"Performance okay, but Rajini has done much better before.",0.0,0.0,0.0,0.0,tmpl_22,1,0,-1,1,2,0,-1,0,-1
+"Performance okk, but Rajini has done much better before.",Mixed_feelings,2,"Performance okk, but Rajini has done much better before.",0.0,0.0,0.0,0.0,tmpl_22,1,0,-1,1,2,0,-1,0,-1
+"Performance okay, but Dhanush has done much better before.",Mixed_feelings,2,"Performance okay, but Dhanush has done much better before.",0.0,0.0,0.0,0.0,tmpl_22,1,0,-1,1,2,0,-1,0,-1
+"Vijay decent performance, screen time limited.",Mixed_feelings,2,"Vijay decent performance, screen time limited.",0.0,0.0,0.0,0.0,tmpl_23,1,0,-1,1,2,0,-1,0,-1
+"Ajith decent performance, screen time limited.",Mixed_feelings,2,"Ajith decent performance, screen time limited.",0.0,0.0,0.0,0.0,tmpl_23,1,0,-1,1,2,0,-1,0,-1
+"Rajini decent performance, screen time limited.",Mixed_feelings,2,"Rajini decent performance, screen time limited.",0.0,0.0,0.0,0.0,tmpl_23,1,0,-1,1,2,0,-1,0,-1
+"Rajini okay okay performance, screen time limited.",Mixed_feelings,2,"Rajini okay okay performance, screen time limited.",0.0,0.0,0.0,0.0,tmpl_23,1,0,-1,1,2,0,-1,0,-1
+"Dhanush decent performance, screen time limited.",Mixed_feelings,2,"Dhanush decent performance, screen time limited.",0.0,0.0,0.0,0.0,tmpl_23,1,0,-1,1,2,0,-1,0,-1
+"Dhanush okay okay performance, screen time limited.",Mixed_feelings,2,"Dhanush okay okay performance, screen time limited.",0.0,0.0,0.0,0.0,tmpl_23,1,0,-1,1,2,0,-1,0,-1
+"Cast performance is passable, Vijay stands out slightly.",Mixed_feelings,2,"Cast performance is passable, Vijay stands out slightly.",0.0,0.0,0.0,0.0,tmpl_24,1,0,-1,1,2,0,-1,0,-1
+"Cast performance is passable, Ajith stands out slightly.",Mixed_feelings,2,"Cast performance is passable, Ajith stands out slightly.",0.0,0.0,0.0,0.0,tmpl_24,1,0,-1,1,2,0,-1,0,-1
+"Cast performance is passable, Rajini stands out slightly.",Mixed_feelings,2,"Cast performance is passable, Rajini stands out slightly.",0.0,0.0,0.0,0.0,tmpl_24,1,0,-1,1,2,0,-1,0,-1
+"Cast performance is passable, Dhanush stands out slightly.",Mixed_feelings,2,"Cast performance is passable, Dhanush stands out slightly.",0.0,0.0,0.0,0.0,tmpl_24,1,0,-1,1,2,0,-1,0,-1
+"Cast performance is passable, Vikram stands out slightly.",Mixed_feelings,2,"Cast performance is passable, Vikram stands out slightly.",0.0,0.0,0.0,0.0,tmpl_24,1,0,-1,1,2,0,-1,0,-1
+"Cast performance is passable, Karthi stands out slightly.",Mixed_feelings,2,"Cast performance is passable, Karthi stands out slightly.",0.0,0.0,0.0,0.0,tmpl_24,1,0,-1,1,2,0,-1,0,-1
+Vijay acting not his best but acceptable for the role.,Mixed_feelings,2,Vijay acting not his best but acceptable for the role.,0.0,0.0,0.0,0.0,tmpl_25,1,0,-1,1,2,0,-1,0,-1
+Ajith acting not his best but acceptable for the role.,Mixed_feelings,2,Ajith acting not his best but acceptable for the role.,0.0,0.0,0.0,0.0,tmpl_25,1,0,-1,1,2,0,-1,0,-1
+Rajini acting not his best but acceptable for the role.,Mixed_feelings,2,Rajini acting not his best but acceptable for the role.,0.0,0.0,0.0,0.0,tmpl_25,1,0,-1,1,2,0,-1,0,-1
+Dhanush acting not his best but acceptable for the role.,Mixed_feelings,2,Dhanush acting not his best but acceptable for the role.,0.0,0.0,0.0,0.0,tmpl_25,1,0,-1,1,2,0,-1,0,-1
+Vikram acting not his best but acceptable for the role.,Mixed_feelings,2,Vikram acting not his best but acceptable for the role.,0.0,0.0,0.0,0.0,tmpl_25,1,0,-1,1,2,0,-1,0,-1
+Karthi acting not his best but acceptable for the role.,Mixed_feelings,2,Karthi acting not his best but acceptable for the role.,0.0,0.0,0.0,0.0,tmpl_25,1,0,-1,1,2,0,-1,0,-1
+Vijay did okay but the role didn't challenge him.,Mixed_feelings,2,Vijay did okay but the role didn't challenge him.,0.0,0.0,0.0,0.0,tmpl_26,1,0,-1,1,2,0,-1,0,-1
+Vijay did sari dhan but the role didn't challenge him.,Mixed_feelings,2,Vijay did sari dhan but the role didn't challenge him.,0.0,0.0,0.0,0.0,tmpl_26,1,0,-1,1,2,0,-1,0,-1
+Ajith did okay but the role didn't challenge him.,Mixed_feelings,2,Ajith did okay but the role didn't challenge him.,0.0,0.0,0.0,0.0,tmpl_26,1,0,-1,1,2,0,-1,0,-1
+Rajini did okay but the role didn't challenge him.,Mixed_feelings,2,Rajini did okay but the role didn't challenge him.,0.0,0.0,0.0,0.0,tmpl_26,1,0,-1,1,2,0,-1,0,-1
+Rajini did ok but the role didn't challenge him.,Mixed_feelings,2,Rajini did ok but the role didn't challenge him.,0.0,0.0,0.0,0.0,tmpl_26,1,0,-1,1,2,0,-1,0,-1
+Dhanush did okay but the role didn't challenge him.,Mixed_feelings,2,Dhanush did okay but the role didn't challenge him.,0.0,0.0,0.0,0.0,tmpl_26,1,0,-1,1,2,0,-1,0,-1
+"Performance wise Vijay average, story thaan save panna mudiyala.",Mixed_feelings,2,"Performance wise Vijay average, story thaan save panna mudiyala.",0.0,0.0,0.0,0.0,tmpl_27,1,0,-1,1,2,0,-1,0,-1
+"Performance wise Vijay average level, story thaan save panna mudiyala.",Mixed_feelings,2,"Performance wise Vijay average level, story thaan save panna mudiyala.",0.0,0.0,0.0,0.0,tmpl_27,1,0,-1,1,2,0,-1,0,-1
+"Performance wise Vijay so so, story thaan save panna mudiyala.",Mixed_feelings,2,"Performance wise Vijay so so, story thaan save panna mudiyala.",0.0,0.0,0.0,0.0,tmpl_27,1,0,-1,1,2,0,-1,0,-1
+"Performance wise Ajith average, story thaan save panna mudiyala.",Mixed_feelings,2,"Performance wise Ajith average, story thaan save panna mudiyala.",0.0,0.0,0.0,0.0,tmpl_27,1,0,-1,1,2,0,-1,0,-1
+"Performance wise Ajith so so, story thaan save panna mudiyala.",Mixed_feelings,2,"Performance wise Ajith so so, story thaan save panna mudiyala.",0.0,0.0,0.0,0.0,tmpl_27,1,0,-1,1,2,0,-1,0,-1
+"Performance wise Rajini average, story thaan save panna mudiyala.",Mixed_feelings,2,"Performance wise Rajini average, story thaan save panna mudiyala.",0.0,0.0,0.0,0.0,tmpl_27,1,0,-1,1,2,0,-1,0,-1
+Vijay action okay but emotional scenes average.,Mixed_feelings,2,Vijay action okay but emotional scenes average.,0.0,0.0,0.0,0.0,tmpl_28,1,0,-1,1,2,0,-1,0,-1
+Vijay action sari dhan but emotional scenes average.,Mixed_feelings,2,Vijay action sari dhan but emotional scenes average.,0.0,0.0,0.0,0.0,tmpl_28,1,0,-1,1,2,0,-1,0,-1
+Vijay action ok but emotional scenes average.,Mixed_feelings,2,Vijay action ok but emotional scenes average.,0.0,0.0,0.0,0.0,tmpl_28,1,0,-1,1,2,0,-1,0,-1
+Ajith action okay but emotional scenes average.,Mixed_feelings,2,Ajith action okay but emotional scenes average.,0.0,0.0,0.0,0.0,tmpl_28,1,0,-1,1,2,0,-1,0,-1
+Rajini action okay but emotional scenes average.,Mixed_feelings,2,Rajini action okay but emotional scenes average.,0.0,0.0,0.0,0.0,tmpl_28,1,0,-1,1,2,0,-1,0,-1
+Rajini action okay but emotional scenes mediocre.,Mixed_feelings,2,Rajini action okay but emotional scenes mediocre.,0.0,0.0,0.0,0.0,tmpl_28,1,0,-1,1,2,0,-1,0,-1
+"Acting so-so from most of the cast, Vijay slightly better.",Mixed_feelings,2,"Acting so-so from most of the cast, Vijay slightly better.",0.0,0.0,0.0,0.0,tmpl_29,1,0,-1,1,2,0,-1,0,-1
+"Acting so-so from most of the cast, Ajith slightly better.",Mixed_feelings,2,"Acting so-so from most of the cast, Ajith slightly better.",0.0,0.0,0.0,0.0,tmpl_29,1,0,-1,1,2,0,-1,0,-1
+"Acting so-so from most of the cast, Rajini slightly better.",Mixed_feelings,2,"Acting so-so from most of the cast, Rajini slightly better.",0.0,0.0,0.0,0.0,tmpl_29,1,0,-1,1,2,0,-1,0,-1
+"Acting so-so from most of the cast, Dhanush slightly better.",Mixed_feelings,2,"Acting so-so from most of the cast, Dhanush slightly better.",0.0,0.0,0.0,0.0,tmpl_29,1,0,-1,1,2,0,-1,0,-1
+"Acting so-so from most of the cast, Vikram slightly better.",Mixed_feelings,2,"Acting so-so from most of the cast, Vikram slightly better.",0.0,0.0,0.0,0.0,tmpl_29,1,0,-1,1,2,0,-1,0,-1
+"Acting so-so from most of the cast, Karthi slightly better.",Mixed_feelings,2,"Acting so-so from most of the cast, Karthi slightly better.",0.0,0.0,0.0,0.0,tmpl_29,1,0,-1,1,2,0,-1,0,-1
+"Rajini acting okay dhan, not great but not bad either.",Mixed_feelings,2,"Rajini acting okay dhan, not great but not bad either.",0.0,0.0,0.0,0.0,tmpl_00,1,0,-1,1,2,0,-1,0,-1
+"Rajini acting ok dhan, not great but not bad either.",Mixed_feelings,2,"Rajini acting ok dhan, not great but not bad either.",0.0,0.0,0.0,0.0,tmpl_00,1,0,-1,1,2,0,-1,0,-1
+"Rajini acting okay dhan, nothing special but not bad either.",Mixed_feelings,2,"Rajini acting okay dhan, nothing special but not bad either.",0.0,0.0,0.0,0.0,tmpl_00,1,0,-1,1,2,0,-1,0,-1
+"Rajini acting ok dhan, not great but not great not bad either.",Mixed_feelings,2,"Rajini acting ok dhan, not great but not great not bad either.",0.0,0.0,0.0,0.0,tmpl_00,1,0,-1,1,2,0,-1,0,-1
+"Dhanush acting okay dhan, not great but not bad either.",Mixed_feelings,2,"Dhanush acting okay dhan, not great but not bad either.",0.0,0.0,0.0,0.0,tmpl_00,1,0,-1,1,2,0,-1,0,-1
+"Dhanush acting okay dhan, not great but not great not bad either.",Mixed_feelings,2,"Dhanush acting okay dhan, not great but not great not bad either.",0.0,0.0,0.0,0.0,tmpl_00,1,0,-1,1,2,0,-1,0,-1
+"Vikram acting okay dhan, not great but not bad either.",Mixed_feelings,2,"Vikram acting okay dhan, not great but not bad either.",0.0,0.0,0.0,0.0,tmpl_00,1,0,-1,1,2,0,-1,0,-1
+"Vikram acting okay dhan, not great but not great not bad either.",Mixed_feelings,2,"Vikram acting okay dhan, not great but not great not bad either.",0.0,0.0,0.0,0.0,tmpl_00,1,0,-1,1,2,0,-1,0,-1
+"Karthi acting okay dhan, not great but not bad either.",Mixed_feelings,2,"Karthi acting okay dhan, not great but not bad either.",0.0,0.0,0.0,0.0,tmpl_00,1,0,-1,1,2,0,-1,0,-1
+"Karthi acting ok dhan, not great but not bad either.",Mixed_feelings,2,"Karthi acting ok dhan, not great but not bad either.",0.0,0.0,0.0,0.0,tmpl_00,1,0,-1,1,2,0,-1,0,-1
+"Karthi acting okay dhan, not great but not great not bad either.",Mixed_feelings,2,"Karthi acting okay dhan, not great but not great not bad either.",0.0,0.0,0.0,0.0,tmpl_00,1,0,-1,1,2,0,-1,0,-1
+"Sivakarthikeyan acting okay dhan, not great but not bad either.",Mixed_feelings,2,"Sivakarthikeyan acting okay dhan, not great but not bad either.",0.0,0.0,0.0,0.0,tmpl_00,1,0,-1,1,2,0,-1,0,-1
+"Sivakarthikeyan acting ok dhan, not great but not bad either.",Mixed_feelings,2,"Sivakarthikeyan acting ok dhan, not great but not bad either.",0.0,0.0,0.0,0.0,tmpl_00,1,0,-1,1,2,0,-1,0,-1
+"Sivakarthikeyan acting okay dhan, not great but paravaayilla either.",Mixed_feelings,2,"Sivakarthikeyan acting okay dhan, not great but paravaayilla either.",0.0,0.0,0.0,0.0,tmpl_00,1,0,-1,1,2,0,-1,0,-1
+"Sivakarthikeyan acting okay dhan, average dhaan but not bad either.",Mixed_feelings,2,"Sivakarthikeyan acting okay dhan, average dhaan but not bad either.",0.0,0.0,0.0,0.0,tmpl_00,1,0,-1,1,2,0,-1,0,-1
+"Surya acting okay dhan, not great but not bad either.",Mixed_feelings,2,"Surya acting okay dhan, not great but not bad either.",0.0,0.0,0.0,0.0,tmpl_00,1,0,-1,1,2,0,-1,0,-1
+"Surya acting sari dhan dhan, nothing special but not bad either.",Mixed_feelings,2,"Surya acting sari dhan dhan, nothing special but not bad either.",0.0,0.0,0.0,0.0,tmpl_00,1,0,-1,1,2,0,-1,0,-1
+Acting sari dhan but could have been better,Mixed_feelings,2,Acting sari dhan but could have been better,0.0,0.0,0.0,0.0,real_aug_004,1,0,-1,1,2,0,-1,0,-1
+Hero acting average level ah thaan irukku,Mixed_feelings,2,Hero acting average level ah thaan irukku,0.0,0.0,0.0,0.0,real_aug_006,1,0,-1,1,2,0,-1,0,-1
+Nadippu okay dhan but expected more,Mixed_feelings,2,Nadippu okay dhan but expected more,0.0,0.0,0.0,0.0,real_aug_010,1,0,-1,1,2,0,-1,0,-1
+Heroine acting ok but hero was terrible,Mixed_feelings,2,Heroine acting ok but hero was terrible,0.0,0.0,0.0,0.0,real_aug_014,1,0,-1,1,2,0,-1,0,-1
