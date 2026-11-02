@@ -1,0 +1,4 @@
+aspect,class,support,precision,recall,f1
+storytelling,Neutral,68,0.77,0.838,0.803
+storytelling,Positive,545,0.869,0.793,0.829
+storytelling,Negative,608,0.826,0.883,0.854

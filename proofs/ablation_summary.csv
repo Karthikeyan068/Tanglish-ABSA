@@ -1,0 +1,4 @@
+condition,focal_gamma,focal_alpha,mean_macro_f1,std_macro_f1,acting_real_n,acting_real_pooled_f1,acting_ci_lo,acting_ci_hi,log
+Weighted CE (gamma=0),0.0,None,0.8756,0.0209,406,0.795,,,checkpoints\ablation_log_0.0_None.txt
+Focal (gamma=2),2.0,None,0.8701,0.0161,406,0.7753,,,checkpoints\ablation_log_2.0_None.txt
+Focal + alpha=0.25,2.0,0.25,0.8736,0.0102,406,0.805,,,checkpoints\ablation_log_2.0_0.25.txt

@@ -1,0 +1,224 @@
+
+======================================================================
+  Error Analysis -- Model: gated
+======================================================================
+
+  Verifying predictions are out-of-fold only...
+  [OOF check] Examples per fold: F1:942, F2:944, F3:944, F4:943, F5:940
+  [OK] Multiple folds present — predictions are out-of-fold only.
+
+
+----------------------------------------------------------------------
+  ASPECT: MUSIC
+----------------------------------------------------------------------
+
+  Confusion Matrix (rows = true, cols = predicted):
+              Positive    Negative     Neutral  <- predicted
+------------------------------------------------------------
+  Positive         621          19          16
+  Negative          15         246          15
+   Neutral           5          11         304
+^ true
+
+  Classification Report (present classes only):
+              precision    recall  f1-score   support
+
+    Positive       0.97      0.95      0.96       656
+    Negative       0.89      0.89      0.89       276
+     Neutral       0.91      0.95      0.93       320
+
+    accuracy                           0.94      1252
+   macro avg       0.92      0.93      0.93      1252
+weighted avg       0.94      0.94      0.94      1252
+
+
+  Top confused pairs (true -> predicted):
+      Positive -> Negative      19 examples  (2.9% of true Positive)
+      Positive -> Neutral       16 examples  (2.4% of true Positive)
+      Negative -> Positive      15 examples  (5.4% of true Negative)
+      Negative -> Neutral       15 examples  (5.4% of true Negative)
+       Neutral -> Negative      11 examples  (3.4% of true Neutral)
+
+  Sample texts (true=Positive predicted as Negative):
+    [ 1] Evlo periya padam ah irundhalum tr ku 600mb dhan
+    [ 2] Pppppaaa apdi iruku semma ethana time tha pakarathu..eagerly waiting
+    [ 3] Nada mokkaya iruk Kaala kabali Mathiri oruk
+    [ 4] Entha mass rajiniyai evlavu nala miss pa.....மகிழ்ச்சி
+    [ 5] Sarkar 10 mins la 1million views
+    [ 6] Rajni sir is getting younger day by day ....hahha thalivan..
+    [ 7] Last few seconds music & video vera levelllll GV da
+    [ 8] Thala mass epovum pola U1 bgm
+    [ 9] Thalapathy 63 trailer ku yarula waiting pannure ga. ....like poringa
+    [10] I lv u thala... Unna adika evanum ila...
+    [11] Yuvan bgm semaya iruku...romba naal kalichu thala kuda join panadhu romba happy iruku...
+    [12] Massss sir semma trailer eppo movie pakka poram
+    [13] Indian biggest budget film Keep support our super star Rajini sir
+    [14] Karthi anna supera erukku diwalikku wait panra anna
+    [15] Namaku thaviyanatha nama than adichi vanganum
+
+
+----------------------------------------------------------------------
+  ASPECT: ACTING
+----------------------------------------------------------------------
+
+  Confusion Matrix (rows = true, cols = predicted):
+              Positive    Negative     Neutral  <- predicted
+------------------------------------------------------------
+  Positive         369           6          12
+  Negative          17         258          10
+   Neutral          10           2         289
+^ true
+
+  Classification Report (present classes only):
+              precision    recall  f1-score   support
+
+    Positive       0.93      0.95      0.94       387
+    Negative       0.97      0.91      0.94       285
+     Neutral       0.93      0.96      0.94       301
+
+    accuracy                           0.94       973
+   macro avg       0.94      0.94      0.94       973
+weighted avg       0.94      0.94      0.94       973
+
+
+  Top confused pairs (true -> predicted):
+      Negative -> Positive      17 examples  (6.0% of true Negative)
+      Positive -> Neutral       12 examples  (3.1% of true Positive)
+      Negative -> Neutral       10 examples  (3.5% of true Negative)
+       Neutral -> Positive      10 examples  (3.3% of true Neutral)
+      Positive -> Negative       6 examples  (1.6% of true Positive)
+
+  Sample texts (true=Negative predicted as Positive):
+    [ 1] main cast oda expressions body language role ku match aagala, main a potential irundhum work aagala.
+    [ 2] romantic scenes la lead pair oda acting first look la okay, but expressions repetitive a irundhuchu. execution
+    [ 3] second half la hero oda acting reaction shots konjam over a pochu, particularly natural a theriyala.
+    [ 4] Audience perspective la, villain oda acting konjam konjam forced a feel aachu. performance uneven a irundhuchu
+    [ 5] Audience perspective la, romantic scenes la lead pair oda acting convincing a illa. character ku required inte
+    [ 6] romantic scenes la lead pair oda acting okay nu ninaichen, particularly expressions repetitive a irundhuchu. n
+    [ 7] comedy portions la actor oda timing okay nu ninaichen, oru sila idathula expressions repetitive a irundhuchu. 
+    [ 8] romantic scenes la lead pair oda acting performance uneven a irundhuchu, main a repetitive a feel aachu.
+    [ 9] karthi a vache inda mass na annan a vachu eppadi pannuvaanga nu yosichu paarunga
+    [10] character artist oda portrayal first look la okay, but body language role ku match aagala. expected level ku v
+    [11] Scene requirement ku romantic scenes la lead pair oda acting character ku required intensity illa; pace break 
+    [12] Screen mela paakumbodhu character artist oda portrayal la expressions repetitive a irundhuchu. Overall a konja
+    [13] Indha movie la supporting actor oda role performance uneven a irundhuchu, aana consistent a illa.
+    [14] Movie paakumbodhu, supporting actor oda role konjam screen la engage panna mudiyala. expressions repetitive a 
+    [15] Romba neram yosichu paatha, second half la hero oda acting konjam consistent a illa. performance uneven a irun
+
+
+----------------------------------------------------------------------
+  ASPECT: STORYTELLING
+----------------------------------------------------------------------
+
+  Confusion Matrix (rows = true, cols = predicted):
+              Positive    Negative     Neutral  <- predicted
+------------------------------------------------------------
+  Positive         416         147          19
+  Negative          36         524          35
+   Neutral           9          46         243
+^ true
+
+  Classification Report (present classes only):
+              precision    recall  f1-score   support
+
+    Positive       0.90      0.71      0.80       582
+    Negative       0.73      0.88      0.80       595
+     Neutral       0.82      0.82      0.82       298
+
+    accuracy                           0.80      1475
+   macro avg       0.82      0.80      0.80      1475
+weighted avg       0.82      0.80      0.80      1475
+
+
+  Top confused pairs (true -> predicted):
+      Positive -> Negative     147 examples  (25.3% of true Positive)
+       Neutral -> Negative      46 examples  (15.4% of true Neutral)
+      Negative -> Positive      36 examples  (6.1% of true Negative)
+      Negative -> Neutral       35 examples  (5.9% of true Negative)
+      Positive -> Neutral       19 examples  (3.3% of true Positive)
+
+  Sample texts (true=Positive predicted as Negative):
+    [ 1] Director wielded dramatic tension with absolute authority, keeping the audience spellbound.
+    [ 2] Director handled parallel storylines masterfully, converging them into a heart-stopping climax.
+    [ 3] Pacing in the climax sequence felt like a masterclass in cross-cutting and narrative tension.
+    [ 4] Condipa hit moviethanu solaravanga ellarum oru like podunga
+    [ 5] Emotional connection formed instantly because characters were written with raw humanity.
+    [ 6] Ithu thaan da Rajini padam .Pa.Ranjith unaku paadam.
+    [ 7] Plotting was bulletproof; repeated viewings only confirm how meticulously every detail was planned.
+    [ 8] Writing built a tangible sense of dread and excitement that held the auditorium spellbound.
+    [ 9] Patha mass ah iruku bigli trailar alavuku worth ah iruku
+    [10] Interval point re-energized the entire premise, turning a routine mystery into a thrilling crusade.
+    [11] Storytelling was vibrant, energetic, and brimming with passionate cinematic vision.
+    [12] intha trailer paatha pirahu...yarukelam #Thalapathy64 mela waiting athigama iruku......
+    [13] First half setup was pure brilliance, every clue subtly planted bloomed during the interval block.
+    [14] Script,music,cinemotography ..mainly karthi acting vera levelu...kaithiye ipadi irukuna thalapathy 64 epadi ir
+    [15] Pacing was relentless yet unhurried, giving every narrative milestone its rightful gravitas.
+
+
+----------------------------------------------------------------------
+  ASPECT: CINEMATOGRAPHY
+----------------------------------------------------------------------
+
+  Confusion Matrix (rows = true, cols = predicted):
+              Positive    Negative     Neutral  <- predicted
+------------------------------------------------------------
+  Positive         419           5          14
+  Negative           8         241          10
+   Neutral           6           5         305
+^ true
+
+  Classification Report (present classes only):
+              precision    recall  f1-score   support
+
+    Positive       0.97      0.96      0.96       438
+    Negative       0.96      0.93      0.95       259
+     Neutral       0.93      0.97      0.95       316
+
+    accuracy                           0.95      1013
+   macro avg       0.95      0.95      0.95      1013
+weighted avg       0.95      0.95      0.95      1013
+
+
+  Top confused pairs (true -> predicted):
+      Positive -> Neutral       14 examples  (3.2% of true Positive)
+      Negative -> Neutral       10 examples  (3.9% of true Negative)
+      Negative -> Positive       8 examples  (3.1% of true Negative)
+       Neutral -> Positive       6 examples  (1.9% of true Neutral)
+      Positive -> Negative       5 examples  (1.1% of true Positive)
+
+  Sample texts (true=Positive predicted as Neutral):
+    [ 1] Transparent cinematography story flow-ah never interrupt pannala. Seamless visual experience.
+    [ 2] Poetic cinematography certain scenes-la story transcend pannuchu. Beyond narrative into pure feeling.
+    [ 3] Padam-ah paatha DOP-ku personally thank panna thonuthu, rare feeling after watching a movie, true impact.
+    [ 4] Camera angles heroic moments-la low angle, vulnerability moments-la high angle, textbook perfect execution.
+    [ 5] Highlight control superb-ah irukku. White-ah blow out aagala, exposure balanced perfectly.
+    [ 6] Rain sequences visually stunning. Water droplets slow motion-la paatha mesmerizing-ah irukku.
+    [ 7] Frame within frame composition shots brilliant-ah irukku. Window, door use panna creative framing.
+    [ 8] Montage sequences cinematography consistent-ah irukku. Different scenes same visual tone maintain pannirukanga
+    [ 9] Young DOP-nu solla older veteran maadhiri maturity irukku. Talent and wisdom both evident.
+    [10] Future Tamil cinema better-ah irukku because this film exist pannuchu. Bar raised, standard set.
+    [11] Bahubali records out of signal shankar daww rajini daww arr dawww vfx daww old is always gold.
+    [12] Next generation filmmakers inspired clearly. Impact visible in interviews and social media posts.
+    [13] Ocean cinematography horizon shots breathtaking. Water color and sky color harmony-ah irukku.
+    [14] Aesthetic experience this film provides complete-ah irukku. Beauty for beauty's sake, justified.
+    [15] Subconscious visual pleasure this cinematography delivers constant-ah irukku. Enjoyment beneath analysis.
+
+
+======================================================================
+  Ranked weaknesses (lowest F1 first)
+======================================================================
+        aspect    class  support  precision  recall    f1
+  storytelling Positive      582      0.902   0.715 0.798
+  storytelling Negative      595      0.731   0.881 0.799
+  storytelling  Neutral      298      0.818   0.815 0.817
+         music Negative      276      0.891   0.891 0.891
+         music  Neutral      320      0.907   0.950 0.928
+        acting Negative      285      0.970   0.905 0.936
+        acting Positive      387      0.932   0.953 0.943
+        acting  Neutral      301      0.929   0.960 0.944
+cinematography Negative      259      0.960   0.931 0.945
+cinematography  Neutral      316      0.927   0.965 0.946
+         music Positive      656      0.969   0.947 0.958
+cinematography Positive      438      0.968   0.957 0.962
+
+[INFO] Full summary saved to checkpoints\error_analysis_gated.csv
