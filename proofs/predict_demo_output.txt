@@ -1,0 +1,35 @@
+========================================
+Original Review: Anirudh bgm vera level fire 🔥🔥 ana story romba slow ah pogudhu 😴 acting ok thaan
+Cleaned Text   : Anirudh bgm vera level fire 🔥 🔥 ana story romba slow ah pogudhu 😴 acting ok thaan
+========================================
+Detected Aspects & Sentiment (Clause-Based):
+----------------------------------------
+- Music          : Positive   (Confidence: 87.32%)
+  [Probabilities ]: Pos: 87.3% | Neg: 9.5% | Neu: 3.2%
+  [Matched Clause]: 'anirudh bgm vera level fire 🔥 🔥'
+- Acting         : Neutral    (Confidence: 42.35%)
+  [Probabilities ]: Pos: 19.5% | Neg: 38.1% | Neu: 42.3%
+  [Matched Clause]: 'story romba slow ah pogudhu 😴 acting ok thaan'
+- Storytelling   : Neutral    (Confidence: 60.58%)
+  [Probabilities ]: Pos: 11.7% | Neg: 27.7% | Neu: 60.6%
+  [Matched Clause]: 'story romba slow ah pogudhu 😴 acting ok thaan'
+========================================
+
+
+
+========================================
+Original Review: Cinematography semma visual treat 😍 but screenplay konjam lag aana hero nadippu mass 🔥
+Cleaned Text   : Cinematography semma visual treat 😍 but screenplay konjam lag aana hero nadippu mass 🔥
+========================================
+Detected Aspects & Sentiment (Clause-Based):
+----------------------------------------
+- Cinematography : Positive   (Confidence: 79.94%)
+  [Probabilities ]: Pos: 79.9% | Neg: 13.9% | Neu: 6.1%
+  [Matched Clause]: 'cinematography semma visual treat 😍'
+- Storytelling   : Negative   (Confidence: 54.94%)
+  [Probabilities ]: Pos: 21.3% | Neg: 54.9% | Neu: 23.8%
+  [Matched Clause]: 'screenplay konjam lag'
+- Acting         : Positive   (Confidence: 87.39%)
+  [Probabilities ]: Pos: 87.4% | Neg: 8.1% | Neu: 4.5%
+  [Matched Clause]: 'hero nadippu mass 🔥'
+========================================
