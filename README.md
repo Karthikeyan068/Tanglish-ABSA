@@ -82,6 +82,7 @@ Full verification artifacts are stored in [`proofs/`](proofs/):
 │   ├── train.py                # 5-fold group-aware multilabel stratified training + focal loss
 │   ├── eval.py                 # Fold evaluation script
 │   ├── predict.py              # Clause-based 5-fold ensemble CLI inference
+│   ├── download_weights.py     # Fetch trained fold checkpoints from GitHub Release v1.0
 │   ├── tune_thresholds.py      # Acting minority-class probability threshold calibration
 │   ├── analyze_errors.py       # Out-of-fold confusion matrices & weakness analysis
 │   ├── run_ablation.py         # Weighted CE vs Focal Loss ablation runner
@@ -104,21 +105,27 @@ Full verification artifacts are stored in [`proofs/`](proofs/):
 pip install -r requirements.txt
 ```
 
-### 2. Run 5-Fold Training (`XLMRobertaGatedFusion`)
+### 2. Download Trained Checkpoints (GitHub Release `v1.0`)
+Pre-trained 5-fold ensemble weights (`best_gated_fold1..5.pt`) and the domain-adapted `xlm-roberta-tanglish` model are hosted on [GitHub Releases (`v1.0`)](https://github.com/Karthikeyan068/Tanglish-ABSA/releases/tag/v1.0):
+```bash
+python src/download_weights.py
+# Or include the domain-adapted XLM-R backbone:
+python src/download_weights.py --include-pretrained
+```
+
+### 3. Or Train From Scratch (`XLMRobertaGatedFusion`)
 ```bash
 python src/train.py --model_type gated --epochs 5 --focal_gamma 2.0 --focal_alpha 0.25
 ```
 
-### 3. Run Loss Ablation & Error Analysis
+### 4. Run Loss Ablation & Error Analysis
 ```bash
 python src/run_ablation.py
 python src/analyze_errors.py --model gated
 python src/tune_thresholds.py
 ```
 
-### 4. Run Clause-Based Inference
+### 5. Run Clause-Based Inference
 ```bash
 python src/predict.py --text "Anirudh bgm vera level fire 🔥🔥 ana story romba slow ah pogudhu 😴 acting ok thaan"
 ```
-
-*(Note: Trained `.pt` checkpoints are excluded from git due to file size; run `src/train.py` to generate `checkpoints/best_gated_fold1..5.pt` locally before running `src/predict.py`.)*
