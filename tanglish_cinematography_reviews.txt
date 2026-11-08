@@ -1,0 +1,131 @@
+# ================================================================================
+
+TANGLISH CINEMATOGRAPHY REVIEWS DATASET
+Total: 60 Reviews (40 Negative, 20 Neutral)
+Focus: Cinematography, Camera Movement, Lighting, Grading, Visual Staging
+
+# ================================================================================
+
+## PART 1: NEGATIVE CINEMATOGRAPHY REVIEWS (40 REVIEWS)
+
+\[CINE-NEG-001\] Night scenes-la lighting romba underexposed, screen-la enna nadakudhu-ne theriyadha alavukku visibility poor.
+\[CINE-NEG-002\] Action sequence la unnecessary shaky camera and fast cuts use pannadhu visual clarity-ah mothama keduthuruchu.
+\[CINE-NEG-003\] Color grading romba artificial and saturated, film tone-ku konjam kooda match aagala.
+\[CINE-NEG-004\] Over-reliance on drone shots; landscape views azhaga irundhaalum scene-oda dramatic mood establish panna mudila.
+\[CINE-NEG-005\] Close-up framing romba jarring-aa irundhuchu, characters emotion capture pannaama claustrophobic feeling mattume koduthuchu.
+\[CINE-NEG-006\] Lens flare everywhere without purpose; visual stylization try panni simple scenes-oda focus-ah distract pannitaanga.
+\[CINE-NEG-007\] Visual consistency missing; daylight outdoor shots natural-aa irundhum interior indoor scenes cheap serial lighting maadhiri irundhuchu.
+\[CINE-NEG-008\] Gimbal movement romba unstable and jerky, dramatic conversations nadakkumbodhu distraction dhaan perisa irundhuchu.
+\[CINE-NEG-009\] Depth of field selection romba poor; background blur panna try panni foreground actors faces-um out-of-focus aaiduchu.
+\[CINE-NEG-010\] Green screen lighting mismatch romba evident, actors scene backdrop-la blend aagaama cutout maadhiri thaniya therinjaanga.
+\[CINE-NEG-011\] Dutch angles and unusual tilted frames forced-aa vecha maadhiri irundhuchu, mood create pannama headache dhaan thandhuchu.
+\[CINE-NEG-012\] Shadows and highlights control romba weak; sunny scenes-la skin tones blown out aaiduchu.
+\[CINE-NEG-013\] Fight scenes-la camera speed ramping overuse pannadhula choreography natural impact lose aaidichu.
+\[CINE-NEG-014\] Cinematographer camera placement-la aesthetic mattum dhaan paathaaru, visual narrative storytelling konjam kooda illa.
+\[CINE-NEG-015\] Color palette scene-ku scene contradict aagudhu; warm tone-la irundhu sudden cool teal shift logic illama irundhuchu.
+\[CINE-NEG-016\] Low-light scenes-la heavy digital noise and grain irundhadhu visual quality-ah drop panniduchu.
+\[CINE-NEG-017\] Wide angle lens use panni actors facial proportions-ah unpleasantly distort pannitaanga close shots-la.
+\[CINE-NEG-018\] Camera angles repetitive-aa irundhuchu; through the entire movie standard mid-shots thavira visual imagination illa.
+\[CINE-NEG-019\] Staging and blocking dull-aa irundhadhula cinematography visually flat and uninspired-aa maariduchu.
+\[CINE-NEG-020\] Car chase visuals chaotic editing and poor camera angles-ala geographical continuity-ye convey panna mudila.
+\[CINE-NEG-021\] Forced slow-motion frames in regular walking shots pacing-ah irritate pannura visual gimmick-aa therinjadhu.
+\[CINE-NEG-022\] Studio sets-la unnatural backlighting use panni realistic sun rays feel-ah completely ruin pannitaanga.
+\[CINE-NEG-023\] Visual tone romba inconsistent; dark thriller-ku theva illadha glossy commercial pop lighting kuduthurukaanga.
+\[CINE-NEG-024\] Pan movements were unsmooth, micro-jitters clearly screen-la therinjadhu showing lack of technical polish.
+\[CINE-NEG-025\] Framing rule of thirds follow panna vendam, but ill-balanced empty headroom frame balance-ah keduthuruchu.
+\[CINE-NEG-026\] Practical lights scene-la overload aagi background clutter create panniduchu, actors facial expression hide aaidichu.
+\[CINE-NEG-027\] Zoom-ins romba melodramatic-aa 90s soap opera style-la use pannirundhadhu visual immersion break pannuchu.
+\[CINE-NEG-028\] Overly crushed black levels; night forest chase scene-la actors silhouettes kooda identify panna mudiyaadha iruttu.
+\[CINE-NEG-029\] Visual rhythm completely off; camera movement emotion elevate pannaama actors pacing kooda clash aachu.
+\[CINE-NEG-030\] Colorist teal and orange look-ah overdo pannitaanga, skin tones looked completely sickly and orange.
+\[CINE-NEG-031\] Handheld camera usage tension enhance pannaama vertigo feel dhaan generate pannuchu simple dialogue scenes-la.
+\[CINE-NEG-032\] Framing-la character power dynamics visualize panna camera angle support panna thavari poiruchu.
+\[CINE-NEG-033\] Action tracking shots cut aagura moments-la camera focus shift panna thadumaaruradhu visible-aa irundhuchu.
+\[CINE-NEG-034\] Smoke and haze excessive-aa use panni image crispness and contrast-ah total-aa destroy pannitaanga.
+\[CINE-NEG-035\] Overly staged lighting setups made rustic village interiors look like an artificial studio showroom.
+\[CINE-NEG-036\] Crane movements unnecessary grandeur display panna use aache thavira scene-oda emotional depth enhance pannala.
+\[CINE-NEG-037\] Shutter angle choice action scene sequences-la strange motion blur and visual stutter produce panniduchu.
+\[CINE-NEG-038\] Shot composition lacked foreground interest, leading to flat two-dimensional visual representations throughout.
+\[CINE-NEG-039\] Overexposed daytime exterior scenes bleached out the scenic sky textures completely into flat white blankets.
+\[CINE-NEG-040\] Overall visuals lacked signature style or mood; technically sloppy camerawork pulled the viewer out of the film.
+
+## PART 2: NEUTRAL CINEMATOGRAPHY REVIEWS (20 REVIEWS)
+
+\[CINE-NEU-001\] Outdoor frames and landscape visuals nalla capture pannirukaanga, but indoor scenes look routine and functional.
+\[CINE-NEU-002\] Lighting setup technically sound-aa irundhaalum, endha specific visual mood or tone-um elevate aagala.
+\[CINE-NEU-003\] Camera work serves the basic script requirements without any bold artistic flourishes or unique compositions.
+\[CINE-NEU-004\] Action scenes-la camera tracking neat-aa dhaan irundhuchu, but slow-motion choices felt routine.
+\[CINE-NEU-005\] Color palette works decently in daylight scenes, but turns slightly muddy and murky during night blocks.
+\[CINE-NEU-006\] Stable camerawork with minimal experimentation; neither visually extraordinary nor technically flawed.
+\[CINE-NEU-007\] Drone visuals provide scale to the backdrop, but recurrent use makes them feel like routine stock footage.
+\[CINE-NEU-008\] Lighting in dramatic confrontations is adequate, though shadows could have been carved out better for intensity.
+\[CINE-NEU-009\] Visual staging is clean enough to follow scene geography, though camera movements are very predictable.
+\[CINE-NEU-010\] Framing obeys conventional standard cinematic rules without attempting anything fresh or inventive.
+\[CINE-NEU-011\] Certain song visual frames look appealing, while narrative sequence camerawork remains strictly ordinary.
+\[CINE-NEU-012\] Color grading is pleasing to the eyes initially, but maintains the same flat look without reflecting emotional shifts.
+\[CINE-NEU-013\] Depth of field is properly calibrated, though background compositions feel a bit plain and uncurated.
+\[CINE-NEU-014\] Handheld camerawork in chase scenes adds mild tension, but doesn't feel particularly distinct.
+\[CINE-NEU-015\] Silhouette shots look photogenic on their own, but their placement within the scene transition feels abrupt.
+\[CINE-NEU-016\] Studio lighting matches the clean commercial template, though it lacks gritty texture for a crime story.
+\[CINE-NEU-017\] Aspect ratio switch-over worked fine conceptually, but didn't bring substantial visual difference to the drama.
+\[CINE-NEU-018\] Wide shots capture the setting effectively, whereas close-up shots feel somewhat repetitive in framing.
+\[CINE-NEU-019\] Good clarity in daylight action choreography, but night action relies too much on digital spotlighting.
+\[CINE-NEU-020\] Decent, standard cinematography that delivers the basics without leaving a lasting visual impression.
+
+ANOTHER ONES:
+
+Negative Reviews (20)
+Cinematography romba disappoint pannuchu. Oru single frame-um memorable-ah illa, theatre-la ukkandhu time waste pannita feel aaguchu.
+Camera work pathetic-ah irukku. Shaky cam overuse pannirukanga, action scene-la enna nadakkudhunu puriyave puriyala.
+Color grading disaster. Ellame washed out-ah irukku, richness-ae illa. Low budget short film maadhiri thonuchu.
+Lighting department thookam pochu pola. Night scenes-la hero face-ae theriyala, dark-ah matter-ah irukku.
+VFX romba fake-ah irukku, greenscreen-nu clear-ah theriyuchu. 2000s Tamil movie-la paatha maadhiri feel aaguchu.
+Song sequences-la oru vision-ae illa. Random angle-la random shot, enna message convey pannanum-nu theriyala.
+Slow motion overuse pannirukkanga. Every fight scene-la slow-mo, hero entry-la slow-mo, coffee kudikkum scene-la kooda slow-mo.
+Cinematographer oru discipline-ae vachirukkala. Wide shot, close-up, extreme close-up ellam randomly cut pannirukanga, continuity-ae illa.
+Aspect ratio-ae consistent-ah illa. Widescreen-la start aagi suddenly normal-ah change aaguchu, jarring-ah irukku.
+Outdoor scenes-la harsh sunlight-la straight shoot pannirukanga. Golden hour concept-ae theriyala pola.
+Focus pull romba poor. Hero sharp-ah irukkaaru, background blurry-ah irukku, okay fine. Aana inga hero-ae out of focus aagi poraaru, who approved this?
+Crowd scenes-la CGI crowd use pannirukanga, super fake-ah theriyuchu. Practical crowd vachu shoot pannalama?
+Anamorphic lens use pannirukanga-nu press release-la sonna, aana screen-la paatha no difference. Waste of budget.
+Climax scene-la thunder and lightning irukku, aana lighting-ae match aagala. Continuity error romba obvious-ah irukku.
+Handheld shots emotional scenes-la okay, aana inga every single scene-layum handheld. Dizzy feeling varala theriyala.
+Close-up shots too extreme. Nostril-ae theriyudhu, face-ae theriyala. Cinematographer focus adjust pannave marandhuttanga pola.
+One scene-la daytime, cut pannina nighttime. Geography and time line-ae make sense aagala, basic continuity theriyadha?
+Rain scenes-la lighting romba artificial-ah irukku. Real rain maadhiri feel-ae varadhey, studio-la shoot pannirukanga-nu obvious-ah theriyuchu.
+Song-la beautiful European location use pannirukanga, aana camera work so mediocre that location waste aaguchu. Sad.
+End credits roll aaguchu, oru frame-um mind-la nilladhey pochu. Forgettable cinematography at its worst.
+🟡 Neutral Reviews (20)
+Cinematography okay-okay-ah irukku. Oru department-ah paatha bad-ah solla mudiyadu, outstanding-ah solla mudiyadu, just passable.
+Chila frames romba beautiful-ah irukku, especially mountain sequences. Aana mathapadi very average dhaan, consistency illa.
+Camera work decent. Emotional scenes-la nalla handle pannirukanga. Action scenes konjam weak, aana overall paatha fine.
+Color grading unique attempt pannirukanga. Enakku personally pidikkadhey pochu, aana oru vision irukkunu theriyuchu. Taste matter.
+VFX mixed bag. Chila shots Hollywood level-ah irukku, chila shots local cable TV level-ah irukku. Uniform-ah illa.
+Lighting-ah paatha effort irukku, aana execution konjam off. Night scenes mood create pannuchu, aana too dark-ah irukku sometimes.
+Drone shots picturesque-ah irukku, aana story-oda relevance konjam questionable. Beautiful for the sake of beautiful.
+Song visuals colorful and vibrant. Fresh idea illai, aana execution decent. Skip panna thonadhey, aana wow factor-um illa.
+Cinematography technically correct-ah irukku. Rules follow pannirukanga, aana risk edukkadhey pochu. Safe and boring.
+Wide shots nalla irukku, close-up shots average. Aana in totality, oru watchable experience.
+First half visually engaging-ah irukku, second half-la camera work lazy-ah aaguchu. Inconsistency-dhaan main issue.
+Handheld camera use intense scenes-la well done, aana konjam over-ah use pannirukanga. Balance correct-ah illa.
+Framing-ah paatha composition knowledge irukku. Aana color and lighting department-oda coordination illa pola. Siloed work maadhiri theriyuchu.
+Action sequences-la camera placement decent, aana edit-oda sync illa. Cinematographer blame-ah, editor blame-ah theriyala.
+Aesthetic-ah paatha oru definite mood set pannirukanga. Padam pudikkadhey pochu, aana visually consistent-ah irukku.
+Location selection nalla irukku, aana camera-la full justice kidaikala. Better scouting better shooting-nu match aagala.
+Underwater scenes unique-ah try pannirukanga. Technically okay, aana narrative-oda connect aagala. Interesting attempt though.
+Lens choice scene-ku scene-ah vary aaguchu. Wide angle, telephoto ellam mix pannirukanga. Experimental-ah irukku, aana confusing-um irukku.
+Background cinematography nalla, foreground weak. Somehow hero-ah shoot panna theriyala, set-ah shoot panna theriyuchu.
+Overall paatha, cinematography padathoda oru strong point-um alla, weak point-um alla. Middle-ah nilluchu. Director vision strong-ah irundha nalla irundhurukum.
+🔴 More Negative (10 Bonus)
+Establishing shots ellam skip pannirukanga. Oru scene-la beach-la irukkaanga, next scene hill station-la. Jarring cut, no transition logic.
+Overexposed shots romba irukku. White-ah blow out aaguchu, detail ellam gone. Basic exposure control theriyala pola.
+Mirror scenes-la camera reflection theriyuchu. This is amateur mistake, how did it pass post production?
+Black and white portions use pannirukanga-nu sonna, but conversion quality romba poor. Proper grey tones-ae illa, just desaturated color.
+Hero introduction shot-la shadow face-ah irukku, dramatic-ah irukku, aana remaining movie-la same hero-ku flat lighting. Effort first scene-oda mudinjuduchu.
+Background-la out of focus elements too distracting. Bokeh control theriyala, everything fighting for attention.
+Time lapse shots technically correct, aana placement weird. Emotional scene-la suddenly time lapse, mood kill aaguchu.
+Climax fight-la torch light effect use pannirukanga-nu nenaichen, aana just poor lighting-nu post-la therinjuchu. Mistake-a intention-a theriyala.
+Vertical composition shots instagram reel maadhiri irukku. Theatre-la 70mm screen-ku enna vertical shot? Vision-ae pudikala.
+Overall cinematography-ah paatha, budget irukku aana vision illa. Paisa potta, padam potta, both wasted.
+
+# END OF CINEMATOGRAPHY DATASET

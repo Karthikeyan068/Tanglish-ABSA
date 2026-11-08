@@ -1,14 +1,15 @@
-# Model weights & training checkpoints
-checkpoints/
-checkpoints_hybrid/
+# Model weights & training checkpoints (keep raw training logs)
+checkpoints/*
+!checkpoints/train_boosted_raw.txt
+checkpoints_hybrid/*
+!checkpoints_hybrid/train_hybrid_raw.txt
 xlm-roberta-tanglish/
 *.pt
 *.pth
 *.bin
 *.safetensors
 
-# Raw corpus & backups
-tanglish_corpus.jsonl
+# Backups
 backup/
 
 # Academic report builds, mark sheets, slides, and temporary artifacts
@@ -27,10 +28,6 @@ figure2.pdf
 figure2.png
 fire.png
 /test.tsv
-cinematography.txt
-storytelling.txt
-tanglish_cinematography_reviews.txt
-*.xlsx
 
 # Python & environment
 __pycache__/
